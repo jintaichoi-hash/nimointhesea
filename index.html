@@ -1,14 +1,104 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nimo</title>
+    <meta name="description" content="nimo: help nimo dodge the other fish in this exciting survival game.">
+    <meta name="keywords" content="nimo, fish game, survival game, browser game, HTML5 game, free online game">
+    <meta name="author" content="Jamjari Team">
+    <meta name="google-adsense-account" content="ca-pub-8179129753758760">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8179129753758760"
+     crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <span class="emoji">🐠</span>
+                <span class="site-title">nimo</span>
+            </div>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#play">Play</a></li>
+                    <li><a href="#how-to-play">How to Play</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <button id="soundToggle" title="Toggle Sound">🔊</button>
+                <button id="themeToggle" title="Toggle Dark/Light Mode">🌓</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section id="play" class="game-view">
+            <div class="game-wrapper">
+                <div id="scorePanel">
+                    <div class="score-item">
+                        <span class="emoji">⏱️</span>
+                        <span id="playerScore">0</span>s
+                    </div>
+                    <div id="krillCounter" class="score-item">
+                        <span class="emoji">🦐</span>
+                        <span id="krillCount">0</span>
+                    </div>
+                    <div id="timerDisplay">3:00</div>
+                    <div class="score-item">
+                        <span class="emoji">🐠</span>
+                    </div>
+                </div>
+                <div class="canvas-container">
+                    <canvas id="gameCanvas"></canvas>
+                    <button id="restartButton">Try Again</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="content" class="content-view">
+            <article class="info-section">
+                <header class="section-header">
+                    <h2>nimo</h2>
+                    <p class="subtitle">Dodge the Danger in the Deep Blue Sea</p>
+                </header>
+                
+                <div class="content-grid">
+                    <section id="about" class="content-card">
+                        <h3>About the Game</h3>
+                        <p>In "nimo," you take control of our favorite little fish as he tries to navigate through a crowded part of the ocean. The waters are full of other fish, and any contact will send nimo back to the start!</p>
+                        <p>This survival simulator tests your reflexes and precision. How long can you keep nimo safe?</p>
+                    </section>
+
+                    <section id="how-to-play" class="content-card">
+                        <h3>How to Play</h3>
+                        <p>Survival is the only goal:</p>
+                        <ul>
+                            <li><strong>Move nimo:</strong> nimo (🐠) follows your mouse or touch movements instantly.</li>
+                            <li><strong>Dodge Others:</strong> Avoid touching any other fish (🐟). If you touch one, the game is over!</li>
+                            <li><strong>Survival Time:</strong> Your score is measured in seconds. Survive as long as you can to set a new record.</li>
+                        </ul>
+                    </section>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <p>&copy; 2026 nimo Game. nimo survival fun.</p>
+            </div>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
